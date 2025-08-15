@@ -1,0 +1,30 @@
+{
+  "name": "votee-wordle-bot",
+  "version": "1.0.0",
+  "description": "AI bot for autoplay Wordle using the Votee API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "play-daily": "ts-node src/index.ts daily",
+    "play-random": "ts-node src/index.ts random",
+    "play-word": "ts-node src/index.ts word"
+  },
+  "keywords": [
+    "wordle",
+    "ai",
+    "bot",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
